@@ -54,7 +54,7 @@ If an operation or function is not specified in the ARP file, then Dremio will h
 
 ## Building and Installation
 
-If you need to compile this plugin with another Dremio version, you need to update `pom.xml`: `version` and `properties->version.dremio` and run the steps below. This plugin should work with Dremio 17+.
+This build targets Dremio 24.3.2. Dremio 24.3 moved `CredentialsService` to `com.dremio.services.credentials`. A plugin jar built against 23.1 does not override `buildPluginConfig` on 24.3, so saving a SingleStore source returns HTTP 500. To compile for another Dremio version, update `pom.xml` (`version` and `properties->version.dremio`) and point the `CredentialsService` import at the package that version uses.
 
 1. In root directory with the `pom.xml` file run `mvn clean install`
 2. Take the resulting .jar file from the target folder and put it to the `$DREMIO_HOME/jars` folder in Dremio

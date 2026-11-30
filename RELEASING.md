@@ -11,11 +11,11 @@ Pushing a version tag to GitHub triggers the [Release](.github/workflows/release
 
 ## Version format
 
-The version in `pom.xml` has the form `<Dremio version>-<plugin version>`, for example `23.1.0-1.0.0`. The release tag is that version prefixed with `v`:
+The version in `pom.xml` has the form `<Dremio version>-<plugin version>`, for example `24.3.2-1.0.0`. The release tag is that version prefixed with `v`:
 
 | `pom.xml` version | Tag |
 | --- | --- |
-| `23.1.0-1.0.0` | `v23.1.0-1.0.0` |
+| `24.3.2-1.0.0` | `v24.3.2-1.0.0` |
 
 The workflow fails before building if the tag does not match the `pom.xml` version.
 
@@ -27,8 +27,8 @@ The workflow fails before building if the tag does not match the `pom.xml` versi
    ```bash
    git checkout master
    git pull
-   git tag v23.1.0-1.0.0
-   git push origin v23.1.0-1.0.0
+   git tag v24.3.2-1.0.0
+   git push origin v24.3.2-1.0.0
    ```
 
 ## What the workflow does

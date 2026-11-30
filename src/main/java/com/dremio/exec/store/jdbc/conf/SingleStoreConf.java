@@ -19,7 +19,7 @@ package com.dremio.exec.store.jdbc.conf;
 import com.dremio.exec.catalog.conf.Property;
 
 import com.dremio.options.OptionManager;
-import com.dremio.security.CredentialsService;
+import com.dremio.services.credentials.CredentialsService;
 import com.dremio.exec.catalog.conf.DisplayMetadata;
 import com.dremio.exec.catalog.conf.NotMetadataImpacting;
 import com.dremio.exec.catalog.conf.Secret;
