@@ -20,6 +20,12 @@
       <artifactId>dremio-ce-jdbc-plugin</artifactId>
       <version>${version.dremio}</version>
     </dependency>
+    <dependency>
+      <groupId>junit</groupId>
+      <artifactId>junit</artifactId>
+      <version>4.13.2</version>
+      <scope>test</scope>
+    </dependency>
   </dependencies>
 
   <build>
