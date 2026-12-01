@@ -123,11 +123,16 @@ data_types:
     dremio:
       name: "VARCHAR"
     required_cast_arguments: "none"
+  # SingleStore accepts CAST(x AS CHAR) and rejects CAST(x AS VARCHAR).
+  # default_cast_spec makes CHAR the type Dremio emits for casts to VARCHAR.
+  # The first mapping would otherwise win, and filters such as
+  # Line_Type = 'MobilePrepaid' are pushed as CAST('MobilePrepaid' AS VARCHAR).
   - source:
       name: "CHAR"
     dremio:
       name: "VARCHAR"
     required_cast_arguments: "none"
+    default_cast_spec: true
   - source:
       name: "LONGTEXT"
     dremio:
