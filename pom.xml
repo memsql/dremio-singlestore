@@ -6,12 +6,12 @@
 
   <groupId>com.dremio.plugin</groupId>
   <!--[Dremio version]-[plugin version]-->
-  <version>23.1.0-1.0.0</version>
+  <version>24.3.2-1.0.0</version>
   <artifactId>dremio-singlestore-plugin</artifactId>
   <name>Dremio SingleStore ARP Connector</name>
 
   <properties>
-    <version.dremio>23.1.0-202211250121140756-a79618c7</version.dremio>
+    <version.dremio>24.3.2-202401241821100032-d2d8a497</version.dremio>
   </properties>
 
   <dependencies>
@@ -19,6 +19,12 @@
       <groupId>com.dremio.community.plugins</groupId>
       <artifactId>dremio-ce-jdbc-plugin</artifactId>
       <version>${version.dremio}</version>
+    </dependency>
+    <dependency>
+      <groupId>junit</groupId>
+      <artifactId>junit</artifactId>
+      <version>4.13.2</version>
+      <scope>test</scope>
     </dependency>
   </dependencies>
 
